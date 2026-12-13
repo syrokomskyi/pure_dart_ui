@@ -4,16 +4,16 @@
 ![Supported platforms](https://badgen.net/pub/flutter-platform/pure_dart_ui?style=for-the-badge)
 ![Supported SDKs](https://badgen.net/pub/dart-platform/pure_dart_ui?style=for-the-badge)
 
-![Cover - Pure Dart UI](https://raw.githubusercontent.com/signmotion/pure_dart_ui/master/images/cover.webp)
+![Cover - Pure Dart UI](https://raw.githubusercontent.com/syrokomskyi/pure_dart_ui/master/images/cover.webp)
 
 [![GitHub License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Pub Package](https://img.shields.io/pub/v/pure_dart_ui.svg?logo=dart&logoColor=00b9fc&color=blue&style=for-the-badge)](https://pub.dartlang.org/packages/pure_dart_ui)
-[![Code Size](https://img.shields.io/github/languages/code-size/signmotion/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/pure_dart_ui)
+[![Code Size](https://img.shields.io/github/languages/code-size/syrokomskyi/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/pure_dart_ui)
 [![Publisher](https://img.shields.io/pub/publisher/pure_dart_ui?style=for-the-badge)](https://pub.dev/publishers/syrokomskyi.com)
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/signmotion/pure_dart_ui/dart-ci.yml?logo=github-actions&logoColor=white&style=for-the-badge)](https://github.com/signmotion/pure_dart_ui/actions)
-[![Pull Requests](https://img.shields.io/github/issues-pr/signmotion/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/pure_dart_ui/pulls)
-[![Issues](https://img.shields.io/github/issues/signmotion/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/signmotion/pure_dart_ui/issues)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/syrokomskyi/pure_dart_ui/dart-ci.yml?logo=github-actions&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/pure_dart_ui/actions)
+[![Pull Requests](https://img.shields.io/github/issues-pr/syrokomskyi/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/pure_dart_ui/pulls)
+[![Issues](https://img.shields.io/github/issues/syrokomskyi/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/pure_dart_ui/issues)
 [![Pub Score](https://img.shields.io/pub/points/pure_dart_ui?logo=dart&logoColor=00b9fc&style=for-the-badge)](https://pub.dev/packages/pure_dart_ui/score)
 
 Classes from `dart:ui` that run on pure Dart.
@@ -21,9 +21,9 @@ Eliminates the error _"Dart library 'dart:ui' is not available on this platform"
 You can now quickly run a third-party package with Flutter dependencies on the server side or CLI.
 Feel free to use it in your awesome project.
 
-[![CodeFactor](https://codefactor.io/repository/github/signmotion/pure_dart_ui/badge?style=for-the-badge)](https://codefactor.io/repository/github/signmotion/pure_dart_ui)
+[![CodeFactor](https://codefactor.io/repository/github/syrokomskyi/pure_dart_ui/badge?style=for-the-badge)](https://codefactor.io/repository/github/syrokomskyi/pure_dart_ui)
 
-Share some ❤️ and star repo to support the [Pure Dart UI](https://github.com/signmotion/pure_dart_ui).
+Share some ❤️ and star repo to support the [Pure Dart UI](https://github.com/syrokomskyi/pure_dart_ui).
 
 _If you write an article about **PureDartUi** or any of [these](https://pub.dev/packages?q=publisher%3Asyrokomskyi.com&sort=updated) packages, let me know and I'll post the URL of the article in the **README**_ 🤝
 
@@ -88,7 +88,7 @@ Look at [changelog](https://pub.dev/packages/pure_dart_ui/changelog).
 
 ## 👋 Welcome
 
-If you encounter any problems, feel free to [open an issue](https://github.com/signmotion/pure_dart_ui/issues). If you feel the package is missing a feature, please [raise a ticket](https://github.com/signmotion/pure_dart_ui/issues) on Github and I'll look into it. Requests and suggestions are warmly welcome. Danke!
+If you encounter any problems, feel free to [open an issue](https://github.com/syrokomskyi/pure_dart_ui/issues). If you feel the package is missing a feature, please [raise a ticket](https://github.com/syrokomskyi/pure_dart_ui/issues) on Github and I'll look into it. Requests and suggestions are warmly welcome. Danke!
 
 Contributions are what make the open-source community such a great place to learn, create, take a new skills, and be inspired.
 
@@ -100,7 +100,7 @@ If this is your first contribution, I'll leave you with some of the best links I
 - [CodeTriangle](https://codetriage.com). Free community tools for contributing to Open Source projects.
 
 The package **PureDartUi** is open-source, stable and well-tested. Development happens on
-[GitHub](https://github.com/signmotion/pure_dart_ui). Feel free to report issues
+[GitHub](https://github.com/syrokomskyi/pure_dart_ui). Feel free to report issues
 or create a pull-request there.
 
 General questions are best asked on
@@ -134,4 +134,4 @@ Ready [for 🪙](https://webduet.de "The Modern Planet-Scale Site for Your Ambit
 
 Created [with ❤️](https://syrokomskyi.com "Andrii Syrokomskyi")
 
-[![fresher](https://img.shields.io/badge/maintained%20using-fresher-darkgreen.svg?style=for-the-badge)](https://github.com/signmotion/fresher "Keeps Projects Up to Date")
+[![fresher](https://img.shields.io/badge/maintained%20using-fresher-darkgreen.svg?style=for-the-badge)](https://github.com/syrokomskyi/fresher "Keeps Projects Up to Date")
