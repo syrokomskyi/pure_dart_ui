@@ -1,4 +1,4 @@
-library pure_dart_ui;
+library;
 
 import 'dart:math' as math;
 
