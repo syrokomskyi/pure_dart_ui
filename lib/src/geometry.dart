@@ -1,3 +1,7 @@
+// Copyright 2013 The Flutter Authors. All rights reserved.
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE-FLUTTER file.
+
 /// ! This class is copied and modified to work from Flutter.
 /// ! Reason:
 /// ! Remove dependencies on Flutter for projects where pure Dart is required.

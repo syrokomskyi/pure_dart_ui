@@ -1,6 +1,6 @@
 // Copyright 2013 The Flutter Authors. All rights reserved.
 // Use of this source code is governed by a BSD-style license that can be
-// found in the LICENSE file of the Flutter project.
+// found in the LICENSE-FLUTTER file.
 //
 // This file is a pure-Dart adaptation of Flutter's dart:ui color APIs.
 // It removes the dependency on the Flutter engine for projects where pure

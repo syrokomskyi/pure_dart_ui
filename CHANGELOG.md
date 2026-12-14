@@ -10,6 +10,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 - Synchronized the ported geometry documentation and constructor form with Flutter 3.50.3, including corrected `Size.isEmpty`, `centerRight`, and `bottomCenter` documentation.
 - Removed integer interpolation helpers that became unused after the floating-point color migration.
 - Added behavioral coverage for color, geometry, and interpolation primitives.
+- Included the Flutter BSD license text and copyright attribution for the adapted `dart:ui` sources.
 
 ## 0.1.10
 - Deleted the vacuous `expect(true, isTrue)` placeholder test; the package is a verbatim extraction of Flutter SDK code and honestly has no test coverage today.

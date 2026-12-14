@@ -58,7 +58,7 @@ The package mirrors a slice of `dart:ui` with the same API shape, adapted from t
 | Member | Kind | Description |
 | --- | --- | --- |
 | `Color` | class | Immutable color with floating-point components, the modern `withValues` API, legacy integer constructors, and `ColorSpace` support. |
-| `ColorSpace` | enum | `sRGB` and `displayP3`. |
+| `ColorSpace` | enum | `sRGB`, `extendedSRGB`, and `displayP3`. |
 | `OffsetBase` | abstract class | Common base for `Offset` and `Size` with comparison operators. |
 | `Offset` | class | 2D vector with distance, direction, scaling, and translation operators. |
 | `Size` | class | Width-height pair with aspect ratio and containment helpers. |
@@ -143,7 +143,9 @@ No additional acknowledgements are recorded for this package.
 
 ## License and attribution
 
-This package is distributed under the [MIT License](https://github.com/syrokomskyi/pure_dart_ui/blob/master/LICENSE).
+The original package scaffolding is distributed under the [MIT License](https://github.com/syrokomskyi/pure_dart_ui/blob/master/LICENSE).
+
+Portions of `lib/src/` are adapted from the Flutter engine's `dart:ui` sources and remain Copyright 2013 The Flutter Authors. Those adapted portions are distributed under the BSD-style license in [`LICENSE-FLUTTER`](https://github.com/syrokomskyi/pure_dart_ui/blob/master/LICENSE-FLUTTER).
 
 Originally created by Andrii Syrokomskyi.
 Maintained by Warpgogol as part of Warpgogol Open Engineering.
