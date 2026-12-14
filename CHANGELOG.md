@@ -3,6 +3,14 @@
 All notable changes to the project `PureDartUI` will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## 0.2.0
+
+- Re-mirrored the Flutter 3.50.3 `dart:ui` color implementation: floating-point color components, `ColorSpace`, `Color.from`, `withValues`, `toARGB32`, wide-gamut conversions, color-space-aware interpolation, floating-point alpha blending, and luminance calculation.
+- Preserved the legacy integer color constructors and accessors as deprecated compatibility APIs, matching Flutter's migration path.
+- Synchronized the ported geometry documentation and constructor form with Flutter 3.50.3, including corrected `Size.isEmpty`, `centerRight`, and `bottomCenter` documentation.
+- Removed integer interpolation helpers that became unused after the floating-point color migration.
+- Added behavioral coverage for color, geometry, and interpolation primitives.
+
 ## 0.1.10
 - Deleted the vacuous `expect(true, isTrue)` placeholder test; the package is a verbatim extraction of Flutter SDK code and honestly has no test coverage today.
 
