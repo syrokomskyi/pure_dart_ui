@@ -366,8 +366,7 @@ class Size extends OffsetBase {
   ///
   ///  * [Size.fromRadius], which is more convenient when the available size
   ///    is the radius of a circle.
-  const Size.square(double dimension)
-      : super(dimension, dimension); // ignore: use_super_parameters
+  const Size.square(double dimension) : super(dimension, dimension);
 
   /// Creates a [Size] with the given [width] and an infinite [height].
   const Size.fromWidth(double width) : super(width, double.infinity);
@@ -429,7 +428,7 @@ class Size extends OffsetBase {
   ///  * [isFinite], which checks whether both dimensions are finite.
   static const Size infinite = Size(double.infinity, double.infinity);
 
-  /// Whether this size encloses a non-zero area.
+  /// Whether this size encloses a zero area.
   ///
   /// Negative areas are considered empty.
   bool get isEmpty => width <= 0.0 || height <= 0.0;
@@ -545,7 +544,7 @@ class Size extends OffsetBase {
   /// The offset to the center of the right edge of the rectangle described by the
   /// given offset (which is interpreted as the top-left corner) and this size.
   ///
-  /// See also [Rect.centerLeft].
+  /// See also [Rect.centerRight].
   Offset centerRight(Offset origin) =>
       Offset(origin.dx + width, origin.dy + height / 2.0);
 
@@ -560,7 +559,7 @@ class Size extends OffsetBase {
   /// the given offset (which is interpreted as the top-left corner) and this
   /// size.
   ///
-  /// See also [Rect.bottomLeft].
+  /// See also [Rect.bottomCenter].
   Offset bottomCenter(Offset origin) =>
       Offset(origin.dx + width / 2.0, origin.dy + height);
 
@@ -857,7 +856,7 @@ class Rect {
 
   /// The offset to the center of the right edge of this rectangle.
   ///
-  /// See also [Size.centerLeft].
+  /// See also [Size.centerRight].
   Offset get centerRight => Offset(right, top + height / 2.0);
 
   /// The offset to the intersection of the bottom and left edges of this rectangle.
@@ -867,7 +866,7 @@ class Rect {
 
   /// The offset to the center of the bottom edge of this rectangle.
   ///
-  /// See also [Size.bottomLeft].
+  /// See also [Size.bottomCenter].
   Offset get bottomCenter => Offset(left + width / 2.0, bottom);
 
   /// The offset to the intersection of the bottom and right edges of this rectangle.

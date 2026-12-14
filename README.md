@@ -1,137 +1,157 @@
-# Pure Dart UI
+[warpgogol®](https://warpgogol.com) · open engineering
 
-![SDK version](https://badgen.net/pub/sdk-version/pure_dart_ui?style=for-the-badge)
-![Supported platforms](https://badgen.net/pub/flutter-platform/pure_dart_ui?style=for-the-badge)
-![Supported SDKs](https://badgen.net/pub/dart-platform/pure_dart_ui?style=for-the-badge)
+Pure-Dart adaptations of `dart:ui` foundation classes — `Color`, `Offset`, `Size`, `Rect`, and the lerp helpers — so packages and tools that need them run on the VM without the Flutter engine.
 
-![Cover - Pure Dart UI](https://raw.githubusercontent.com/syrokomskyi/pure_dart_ui/master/images/cover.webp)
 
-[![GitHub License](https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![Pub Package](https://img.shields.io/pub/v/pure_dart_ui.svg?logo=dart&logoColor=00b9fc&color=blue&style=for-the-badge)](https://pub.dartlang.org/packages/pure_dart_ui)
-[![Code Size](https://img.shields.io/github/languages/code-size/syrokomskyi/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/pure_dart_ui)
-[![Publisher](https://img.shields.io/pub/publisher/pure_dart_ui?style=for-the-badge)](https://pub.dev/publishers/syrokomskyi.com)
+[![Pub version](https://img.shields.io/pub/v/pure_dart_ui.svg)](https://pub.dev/packages/pure_dart_ui)
+[![CI](https://github.com/syrokomskyi/pure_dart_ui/actions/workflows/dart-ci.yml/badge.svg)](https://github.com/syrokomskyi/pure_dart_ui/actions/workflows/dart-ci.yml)
+[![Pub points](https://img.shields.io/pub/points/pure_dart_ui)](https://pub.dev/packages/pure_dart_ui/score)
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/syrokomskyi/pure_dart_ui/dart-ci.yml?logo=github-actions&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/pure_dart_ui/actions)
-[![Pull Requests](https://img.shields.io/github/issues-pr/syrokomskyi/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/pure_dart_ui/pulls)
-[![Issues](https://img.shields.io/github/issues/syrokomskyi/pure_dart_ui?logo=github&logoColor=white&style=for-the-badge)](https://github.com/syrokomskyi/pure_dart_ui/issues)
-[![Pub Score](https://img.shields.io/pub/points/pure_dart_ui?logo=dart&logoColor=00b9fc&style=for-the-badge)](https://pub.dev/packages/pure_dart_ui/score)
+[pub.dev](https://pub.dev/packages/pure_dart_ui) | [API reference](https://pub.dev/documentation/pure_dart_ui/latest/) | [Repository](https://github.com/syrokomskyi/pure_dart_ui) | [License](https://github.com/syrokomskyi/pure_dart_ui/blob/master/LICENSE)
 
-Classes from `dart:ui` that run on pure Dart.
-Eliminates the error _"Dart library 'dart:ui' is not available on this platform"_.
-You can now quickly run a third-party package with Flutter dependencies on the server side or CLI.
-Feel free to use it in your awesome project.
+## Quick start
 
-[![CodeFactor](https://codefactor.io/repository/github/syrokomskyi/pure_dart_ui/badge?style=for-the-badge)](https://codefactor.io/repository/github/syrokomskyi/pure_dart_ui)
+### AI-agent-assisted use
 
-Share some ❤️ and star repo to support the [Pure Dart UI](https://github.com/syrokomskyi/pure_dart_ui).
+Copy one of these prompts into your coding agent. Each prompt is a single line in the source; the page wraps it visually, and copying still yields the complete prompt.
 
-_If you write an article about **PureDartUi** or any of [these](https://pub.dev/packages?q=publisher%3Asyrokomskyi.com&sort=updated) packages, let me know and I'll post the URL of the article in the **README**_ 🤝
+**Integrate the package into your project:**
 
-## 🔥 Motivation
+> Add the Dart package `pure_dart_ui` to this project. Use `package:pure_dart_ui/pure_dart_ui.dart` instead of `dart:ui` so the code runs on the plain Dart VM. Create a minimal working example and make any required `pubspec.yaml` changes.
 
-Sometimes we want to use nice packages from pub.dev on the CLI or server side.
-But (sometimes) the needed package has dependencies on Flutter...
+**Port a Flutter-dependent geometry utility to the command line:**
 
-I created `pure_dart_ui` to address this injustice in a single line (see `Usage` section below).
+> Port a small geometry or color utility that currently imports `dart:ui` to run as a pure Dart command-line program with `pure_dart_ui`. Replace the `dart:ui` import, keep the same `Rect`, `Offset`, and `Color` logic working, run it, and make any required project changes.
 
-## 🌟 Features
+### Deterministic setup
 
-### Classes independed of the Flutter SDK
+Install the package:
 
-- `Color`
-- `Offset`
-- `Rect`
-- `Size`
+```sh
+dart pub add pure_dart_ui
+```
 
-### Functions independed of the Flutter SDK
-
-- `clampDouble`
-- `lerpDouble`
-
-## 🚀 Usage
-
-Add the package `pure_dart_ui` to `pubspec.yaml` and import the library:
+Import it:
 
 ```dart
 import 'package:pure_dart_ui/pure_dart_ui.dart';
 ```
 
-Or, if you want to fix the error stream when you run `dart main.dart`, then replace the line
+Use the familiar `dart:ui` types without Flutter:
 
 ```dart
-// replace this import and be happy
-import 'dart:ui';
+print(const Color(0xFFAABBCC));
+print(const Offset(3, 4).distance);
+print(const Rect.fromLTWH(0, 0, 100, 50));
 ```
 
-with the line above in the desired 3rd-party package.
+```text
+Color(alpha: 1.0000, red: 0.6667, green: 0.7333, blue: 0.8000, colorSpace: ColorSpace.sRGB)
+5.0
+Rect.fromLTRB(0.0, 0.0, 100.0, 50.0)
+```
 
-Use the classes and functions in this package same way you used `Flutter dart:ui`.
+## Capability map
 
-In other words, you can create your own application or use a 3rd-party package with [dart:ui features](https://api.flutter.dev/flutter/dart-ui/dart-ui-library.html) based on a pure Dart, without depending on the Flutter SDK.
+The package mirrors a slice of `dart:ui` with the same API shape, adapted from the Flutter sources for the pure Dart VM.
 
-### Use `Color`
+| Member | Kind | Description |
+| --- | --- | --- |
+| `Color` | class | Immutable color with floating-point components, the modern `withValues` API, legacy integer constructors, and `ColorSpace` support. |
+| `ColorSpace` | enum | `sRGB` and `displayP3`. |
+| `OffsetBase` | abstract class | Common base for `Offset` and `Size` with comparison operators. |
+| `Offset` | class | 2D vector with distance, direction, scaling, and translation operators. |
+| `Size` | class | Width-height pair with aspect ratio and containment helpers. |
+| `Rect` | class | Immutable rectangle with construction, intersection, and containment geometry. |
+| `lerpDouble` | function | Linear interpolation tolerating null operands. |
+| `clampDouble` | function | Clamps a value into a range. |
+
+Anything in `dart:ui` beyond this slice — painting, text layout, image codecs, windowing — is not part of the package.
+
+## Usage
+
+The examples assume the import:
 
 ```dart
-const color = Color(0xffa1b2c3);
+import 'package:pure_dart_ui/pure_dart_ui.dart';
 ```
 
-## 🔗 Similar Projects
+### Colors
 
-- [universal_io](https://pub.dev/packages/universal_io)
-  A cross-platform `dart:io`.
-- [universal_html](https://pub.dev/packages/universal_html)
-  A cross-platform `dart:html`.
+```dart
+const color = Color(0xFFAABBCC);
+print(color);
+```
 
-## ✨ What's New
+```text
+Color(alpha: 1.0000, red: 0.6667, green: 0.7333, blue: 0.8000, colorSpace: ColorSpace.sRGB)
+```
 
-Look at [changelog](https://pub.dev/packages/pure_dart_ui/changelog).
+### Geometry
 
-## 👋 Welcome
+```dart
+print(const Offset(3, 4).distance);
+print(const Size(10, 20));
+print(const Rect.fromLTWH(0, 0, 100, 50));
+```
 
-If you encounter any problems, feel free to [open an issue](https://github.com/syrokomskyi/pure_dart_ui/issues). If you feel the package is missing a feature, please [raise a ticket](https://github.com/syrokomskyi/pure_dart_ui/issues) on Github and I'll look into it. Requests and suggestions are warmly welcome. Danke!
+```text
+5.0
+Size(10.0, 20.0)
+Rect.fromLTRB(0.0, 0.0, 100.0, 50.0)
+```
 
-Contributions are what make the open-source community such a great place to learn, create, take a new skills, and be inspired.
+### Interpolation helpers
 
-If this is your first contribution, I'll leave you with some of the best links I've found: they will help you get started or/and become even more efficient.
+```dart
+print(lerpDouble(0, 10, 0.5));
+print(clampDouble(15, 0, 10));
+```
 
-- [Guide to Making a First Contribution](https://github.com/firstcontributions/first-contributions). You will find the guide in your native language.
-- [How to Contribute to Open Source](https://opensource.guide/how-to-contribute). Longread for deep diving for first-timers and for veterans.
-- [Summer Guide from Google](https://youtu.be/qGTQ7dEZXZc).
-- [CodeTriangle](https://codetriage.com). Free community tools for contributing to Open Source projects.
+```text
+5.0
+10.0
+```
 
-The package **PureDartUi** is open-source, stable and well-tested. Development happens on
-[GitHub](https://github.com/syrokomskyi/pure_dart_ui). Feel free to report issues
-or create a pull-request there.
+### Unblocking server and CLI use of Flutter-bound packages
 
-General questions are best asked on
-[StackOverflow](https://stackoverflow.com/questions/tagged/pure_dart_ui).
+A package that only uses `dart:ui` for these foundation types can often run on the VM by swapping the import line `dart:ui` for `package:pure_dart_ui/pure_dart_ui.dart`. The same trick applies to your own shared libraries.
 
-And here is a curated list of how you can help:
+Use the capability map for the complete API surface. Generated API documentation gives member-level signatures.
 
-- Documenting the undocumented. Whenever you come across a class, property, or method within our codebase that you're familiar with and notice it lacks documentation, kindly spare a couple of minutes to jot down some helpful notes for your fellow developers.
-- Refining the code. While I'm aware it's primarily my responsibility to refactor the code, I wholeheartedly welcome any contributions you're willing to make in this area. Your insights and improvements are appreciated!
-- Constructive code reviews. Should you discover a more efficient approach to achieve something, I'm all ears. Your suggestions for enhancement are invaluable.
-- Sharing your examples. If you've experimented with our use cases or have crafted some examples of your own, feel free to add them to the `example` directory. Your practical insights can enrich our resource pool.
-- Fix typos/grammar mistakes.
-- Report bugs and scenarios that are difficult to implement.
-- Implement new features by making a pull-request.
+## Platform notes and limitations
 
-## ✅ TODO (perhaps)
+The package is pure Dart and runs everywhere the Dart SDK runs — VM, web, and compiled targets.
 
-Once you start using the **PureDartUi**, it will become easy to choose the functionality to contribute. But if you already get everything you need from this package but have some free time, let me write here what I have planned:
+This is a deliberate subset: only the classes listed in the capability map exist. Code that touches painting, text layout, or image codecs in `dart:ui` still needs Flutter.
 
-- Documenting the undocumented. Whenever you come across a class, property, or method within our codebase that you're familiar with and notice it lacks documentation, kindly spare a couple of minutes to jot down some helpful notes for your fellow developers.
-- Refining the code. While I'm aware it's primarily my responsibility to refactor the code, I wholeheartedly welcome any contributions you're willing to make in this area. Your insights and improvements are appreciated!
-- Constructive code reviews. Should you discover a more efficient approach to achieve something, I'm all ears. Your suggestions for enhancement are invaluable.
-- Sharing your examples. If you've experimented with our use cases or have crafted some examples of your own, feel free to add them to the `example` directory. Your practical insights can enrich our resource pool.
-- Fix typos/grammar mistakes.
-- Report bugs and scenarios that are difficult to implement.
-- Implement new features by making a pull-request.
+The adaptation tracks the Flutter engine sources, where `Color` components are floating-point values; code compiled against the legacy integer-only assumptions may behave differently in edge rounding cases. The types are structurally similar to `dart:ui`'s but are not the same types — values do not pass across the Flutter boundary without conversion.
 
-It's just a habit of mine: writing down ideas that come to mind while working on a project. I confess that I rarely return to these notes. But now, hopefully, even if you don't have an idea yet, the above notes will help you choose the suitable "feature" and become a contributor to the open-source community.
+## Verification
 
-Ready [for 🪙](https://webduet.de "The Modern Planet-Scale Site for Your Ambitions")
+CI runs on Dart stable on Ubuntu. The workflow checks formatting, runs static analysis, and executes unit tests.
 
-Created [with ❤️](https://syrokomskyi.com "Andrii Syrokomskyi")
+See [Dart CI](https://github.com/syrokomskyi/pure_dart_ui/actions/workflows/dart-ci.yml) and the [test suite](https://github.com/syrokomskyi/pure_dart_ui/tree/master/test).
+
+## Contributing
+
+Read [CONTRIBUTING.md](https://github.com/syrokomskyi/pure_dart_ui/blob/master/CONTRIBUTING.md) before opening a pull request. Use [GitHub issues](https://github.com/syrokomskyi/pure_dart_ui/issues) for bug reports and feature proposals.
+
+## Acknowledgements
+
+No additional acknowledgements are recorded for this package.
+
+## License and attribution
+
+This package is distributed under the [MIT License](https://github.com/syrokomskyi/pure_dart_ui/blob/master/LICENSE).
+
+Originally created by Andrii Syrokomskyi.
+Maintained by Warpgogol as part of Warpgogol Open Engineering.
 
 [![fresher](https://img.shields.io/badge/maintained%20using-fresher-darkgreen.svg?style=for-the-badge)](https://github.com/syrokomskyi/fresher "Keeps Projects Up to Date")
+
+**Small tools. Serious engineering.**
+
+Read the source. Run the tests. Decide for yourself.
+
+[warpgogol®](https://warpgogol.com) · open engineering

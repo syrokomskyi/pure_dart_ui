@@ -1,8 +1,7 @@
 name: pure_dart_ui
 description: >-
-  The classes and functions from dart:ui that works on all platforms:
-  Color, Offset, Rect, Size, etc.
-repository: https://github.com/signmotion/pure_dart_ui.git
+  Pure-Dart adaptations of dart:ui foundation classes — Color, Offset, Size, Rect, and the lerp helpers — so packages and tools that need them run on the VM without the Flutter engine.
+repository: https://github.com/syrokomskyi/pure_dart_ui
 topics:
   - pure-dart
   - user-interface
