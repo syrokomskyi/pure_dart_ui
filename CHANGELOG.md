@@ -4,6 +4,7 @@ All notable changes to the project `PureDartUI` will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
 ## 0.1.10
+- Deleted the vacuous `expect(true, isTrue)` placeholder test; the package is a verbatim extraction of Flutter SDK code and honestly has no test coverage today.
 
 - Provided a link to [webduet.de](https://webduet.de "The Modern Planet-Scale Site for Your Ambitions") into `README`.
 - Enhanced [Fresher's badge](https://github.com/signmotion/fresher).
