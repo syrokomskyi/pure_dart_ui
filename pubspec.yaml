@@ -1,6 +1,6 @@
 name: pure_dart_ui
 description: >-
-  Pure-Dart adaptations of dart:ui foundation classes — Color, Offset, Size, Rect, and the lerp helpers — so packages and tools that need them run on the VM without the Flutter engine.
+  Pure-Dart adaptations of dart:ui foundation classes: Color, Offset, Size, Rect, and lerp helpers, so packages and tools run on the VM without the Flutter engine.
 repository: https://github.com/syrokomskyi/pure_dart_ui
 topics:
   - pure-dart
@@ -15,7 +15,7 @@ topics:
 # You can calculate the number version code by this formula:
 #   code = m[A]jor * 100 * 100 + m[I]nor * 100 + [P]atch
 # Otherwise: +AAIIPP
-version: 1.0.1
+version: 1.0.2
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
