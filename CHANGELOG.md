@@ -1,69 +1,118 @@
 # Changelog
 
-All notable changes to the project `PureDartUI` will be documented in this file.
-See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
+All notable changes to this project are documented here. Entries are grouped by type; repetitive documentation, CI, and dependency-only maintenance is summarized.
+
+## Unreleased
+
+## 1.0.0
+
+### Changed
+
+- Advanced the package to the 1.x stabilization baseline as part of the fleet-wide major version reset.
 
 ## 0.2.0
 
+### Breaking
+
 - Re-mirrored the Flutter 3.50.3 `dart:ui` color implementation: floating-point color components, `ColorSpace`, `Color.from`, `withValues`, `toARGB32`, wide-gamut conversions, color-space-aware interpolation, floating-point alpha blending, and luminance calculation.
+
+### Changed
+
 - Preserved the legacy integer color constructors and accessors as deprecated compatibility APIs, matching Flutter's migration path.
-- Synchronized the ported geometry documentation and constructor form with Flutter 3.50.3, including corrected `Size.isEmpty`, `centerRight`, and `bottomCenter` documentation.
+- Synchronized ported geometry documentation and constructor forms with Flutter 3.50.3, including corrected `Size.isEmpty`, `centerRight`, and `bottomCenter` documentation.
 - Removed integer interpolation helpers that became unused after the floating-point color migration.
+
+### CI/Infra
+
 - Added behavioral coverage for color, geometry, and interpolation primitives.
-- Included the Flutter BSD license text and copyright attribution for the adapted `dart:ui` sources.
+- Included the Flutter BSD license text and copyright attribution for adapted `dart:ui` sources.
 
 ## 0.1.10
-- Deleted the vacuous `expect(true, isTrue)` placeholder test; the package is a verbatim extraction of Flutter SDK code and honestly has no test coverage today.
 
-- Provided a link to [webduet.de](https://webduet.de "The Modern Planet-Scale Site for Your Ambitions") into `README`.
-- Enhanced [Fresher's badge](https://github.com/signmotion/fresher).
-- Upgraded dependencies.
+### Docs
+
+- Added the webduet.de link and refreshed the Fresher badge.
+
+### CI/Infra
+
+- Deleted the vacuous placeholder test and upgraded dependencies.
 
 ## 0.1.9
 
-- Enhanced `README`: added an opening speech in Welcome section, What's New section, shorted sentences, replaced badges with supported platforms to <https://badgen.net/pub>, etc.
+### Docs
+
+- Iterated on README presentation and platform metadata.
+
+### CI/Infra
+
 - Upgraded dependencies.
 
 ## 0.1.8
 
-- Added a link to [CodeTriangle](https://codetriage.com) in `README`.
-- Provided CodeFactor badge in `README`.
-- Added emojis to **Usage** and **Welcome** sections in `README`.
-- Changed a representation of supported platforms and SDKs in `README`.
+### Docs
+
+- Added contribution, quality, platform, and SDK information to README.
+
+### CI/Infra
+
 - Upgraded dependencies.
 
 ## 0.1.7
 
-- Updated `README`.
+### Docs
+
+- Updated README.
 
 ## 0.1.6
 
-- Updated badges, added a help for first-time contributors in **Welcome** section, included supported platforms and SDKs, and provided **Motivation** section in`README`.
+### Docs
+
+- Updated badges, contributor guidance, supported platforms, SDK metadata, and motivation documentation.
 
 ## 0.1.5
 
-- Provided CI.
-- Enhanced `README`.
-- Added `README` with resources to the example folder.
+### Docs
+
+- Added package and example documentation resources.
+
+### CI/Infra
+
+- Added CI.
 
 ## 0.1.4
+
+### CI/Infra
 
 - Renamed the example file.
 
 ## 0.1.3
 
-- Updated `README`.
+### Docs
+
+- Updated README.
 
 ## 0.1.2
 
-- Updated `README`.
-- Added to imported standard math library a prefix `math`.
+### Changed
+
+- Prefixed the imported standard math library as `math`.
+
+### Docs
+
+- Updated README.
 
 ## 0.1.1
 
-- Updated `README`.
+### Docs
+
+- Updated README.
+
+### CI/Infra
+
 - Upgraded dependencies.
 
 ## 0.1.0
+
+### Added
 
 - Initial release.
