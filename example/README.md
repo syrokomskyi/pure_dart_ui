@@ -1,6 +1,6 @@
 # Example
 
-This example demonstrates `pure_dart_ui` in a single-file Dart program: constructing a color and printing it, entirely on the pure Dart VM.
+This example demonstrates `pure_dart_ui` in a single-file Dart program: constructing a color and locale and printing them, entirely on the pure Dart VM.
 
 ## Prerequisites
 

@@ -4,6 +4,10 @@ All notable changes to this project are documented here. Entries are grouped by 
 
 ## Unreleased
 
+### Added
+
+- Added a pure-Dart `Locale` adaptation matching Flutter's `dart:ui` API, including deprecated language and region subtag canonicalization, equality and hash behavior, debugging string output, and BCP47 `toLanguageTag()` output.
+
 ## 1.0.2
 
 ### Changed

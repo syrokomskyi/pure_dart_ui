@@ -1,6 +1,6 @@
 [warpgogol®](https://warpgogol.com) ![](https://raw.githubusercontent.com/syrokomskyi/pure_dart_ui/master/images/warpgogol-mark.png) open engineering
 
-Pure-Dart adaptations of `dart:ui` foundation classes — `Color`, `Offset`, `Size`, `Rect`, and the lerp helpers — so packages and tools that need them run on the VM without the Flutter engine.
+Pure-Dart adaptations of `dart:ui` foundation classes — `Color`, `Offset`, `Size`, `Rect`, `Locale`, and the lerp helpers — so packages and tools that need them run on the VM without the Flutter engine.
 
 
 API fingerprint:
@@ -9,6 +9,7 @@ API fingerprint:
 const color = Color(0xFFAABBCC);
 const offset = Offset(3, 4);
 const rect = Rect.fromLTWH(0, 0, 100, 50);
+const locale = Locale('zh', 'CN');
 ```
 
 [![Pub version](https://img.shields.io/pub/v/pure_dart_ui.svg)](https://pub.dev/packages/pure_dart_ui)
@@ -28,7 +29,7 @@ Copy a task into your coding agent.
 ```text
 Add the Dart package `pure_dart_ui` to this project.
 
-Inspect the installed package version and public API. Use `package:pure_dart_ui/pure_dart_ui.dart` instead of `dart:ui` so the code runs on the plain Dart VM while preserving existing behavior. Handle relevant failures and resource ownership. Add a minimal working example and relevant tests.
+Inspect the installed package version and public API. Use `package:pure_dart_ui/pure_dart_ui.dart` instead of `dart:ui` so supported color, geometry, locale, and interpolation code runs on the plain Dart VM while preserving existing behavior. Handle relevant failures and resource ownership. Add a minimal working example and relevant tests.
 
 Run static analysis and tests. Report the package version, changed files, and verification results.
 ```
@@ -36,9 +37,9 @@ Run static analysis and tests. Report the package version, changed files, and ve
 **Port a Flutter-dependent geometry utility to the command line:**
 
 ```text
-Port a small geometry or color utility that currently imports `dart:ui` to run as a pure Dart command-line program with `pure_dart_ui`.
+Port a small geometry, color, or locale utility that currently imports `dart:ui` to run as a pure Dart command-line program with `pure_dart_ui`.
 
-Replace the `dart:ui` import, keep the same `Rect`, `Offset`, and `Color` logic working, and run the program.
+Replace the `dart:ui` import, keep the same `Rect`, `Offset`, `Color`, or `Locale` logic working, and run the program.
 
 Inspect the installed package version and public API before changing code. Preserve existing behavior, handle relevant failures and resource ownership, and make any required project changes. Keep the implementation self-contained, add or update a minimal working example and relevant tests, then run static analysis and tests. Report the package version, changed files, and verification results.
 ```
@@ -63,12 +64,14 @@ Use the familiar `dart:ui` types without Flutter:
 print(const Color(0xFFAABBCC));
 print(const Offset(3, 4).distance);
 print(const Rect.fromLTWH(0, 0, 100, 50));
+print(const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans', countryCode: 'CN').toLanguageTag());
 ```
 
 ```text
 Color(alpha: 1.0000, red: 0.6667, green: 0.7333, blue: 0.8000, colorSpace: ColorSpace.sRGB)
 5.0
 Rect.fromLTRB(0.0, 0.0, 100.0, 50.0)
+zh-Hans-CN
 ```
 
 ## Capability map
@@ -83,6 +86,7 @@ The package mirrors a slice of `dart:ui` with the same API shape, adapted from t
 | `Offset` | class | 2D vector with distance, direction, scaling, and translation operators. |
 | `Size` | class | Width-height pair with aspect ratio and containment helpers. |
 | `Rect` | class | Immutable rectangle with construction, intersection, and containment geometry. |
+| `Locale` | class | Unicode language, script, and region identifier with deprecated-subtag canonicalization and BCP47 output. |
 | `lerpDouble` | function | Linear interpolation tolerating null operands. |
 | `clampDouble` | function | Clamps a value into a range. |
 
@@ -121,6 +125,25 @@ Size(10.0, 20.0)
 Rect.fromLTRB(0.0, 0.0, 100.0, 50.0)
 ```
 
+### Locales
+
+```dart
+const locale = Locale.fromSubtags(
+  languageCode: 'zh',
+  scriptCode: 'Hans',
+  countryCode: 'CN',
+);
+print(locale);
+print(locale.toLanguageTag());
+print(const Locale('iw').languageCode);
+```
+
+```text
+zh_Hans_CN
+zh-Hans-CN
+he
+```
+
 ### Interpolation helpers
 
 ```dart
@@ -145,7 +168,7 @@ The package is pure Dart and runs everywhere the Dart SDK runs — VM, web, and 
 
 This is a deliberate subset: only the classes listed in the capability map exist. Code that touches painting, text layout, or image codecs in `dart:ui` still needs Flutter.
 
-The adaptation tracks the Flutter engine sources, where `Color` components are floating-point values; code compiled against the legacy integer-only assumptions may behave differently in edge rounding cases. The types are structurally similar to `dart:ui`'s but are not the same types — values do not pass across the Flutter boundary without conversion.
+The adaptation tracks the Flutter engine sources, where `Color` components are floating-point values; code compiled against the legacy integer-only assumptions may behave differently in edge rounding cases. `Locale` mirrors Flutter's subtag canonicalization but does not validate every CLDR subtag at construction time, matching `dart:ui`. The types are structurally similar to `dart:ui`'s but are not the same types — values do not pass across the Flutter boundary without conversion.
 
 ## Verification
 

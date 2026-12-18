@@ -1,6 +1,6 @@
 name: pure_dart_ui
 description: >-
-  Pure-Dart adaptations of dart:ui foundation classes: Color, Offset, Size, Rect, and lerp helpers, so packages and tools run on the VM without the Flutter engine.
+  Pure-Dart adaptations of dart:ui foundation classes: Color, Offset, Size, Rect, Locale, and lerp helpers for the VM without Flutter.
 repository: https://github.com/syrokomskyi/pure_dart_ui
 topics:
   - pure-dart
@@ -8,6 +8,7 @@ topics:
   - geometry
   - color
   - rectangle
+  - locale
 
 # Compatible with https://semver.org
 # Format:
